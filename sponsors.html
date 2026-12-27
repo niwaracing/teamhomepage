@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スポンサー・パートナー | NIWA RACING（長野県）</title>
+    <meta name="description" content="NIWA RACINGを支えてくださるスポンサー・パートナー企業のご紹介。公式サイトへのリンクと、NIWA RACINGで取り扱い・取り付け・施工できる商品のご案内。">
+    <link rel="icon" href="./images/teamrogo.jpg" type="image/jpeg">
+    <link rel="canonical" href="https://niwaracing.github.io/teamhomepage/sponsors.html">
+
+    <!-- OGP / Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NIWA RACING">
+    <meta property="og:url" content="https://niwaracing.github.io/teamhomepage/sponsors.html">
+    <meta property="og:title" content="スポンサー・パートナー | NIWA RACING">
+    <meta property="og:description" content="NIWA RACINGを支えてくださるスポンサー・パートナー企業のご紹介。公式サイトへのリンクと、NIWA RACINGで取り扱い・取り付け・施工できる商品のご案内。">
+    <meta property="og:image" content="https://niwaracing.github.io/teamhomepage/images/car-main.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="スポンサー・パートナー | NIWA RACING">
+    <meta name="twitter:description" content="NIWA RACINGを支えてくださるスポンサー・パートナー企業のご紹介。公式サイトへのリンクと、NIWA RACINGで取り扱い・取り付け・施工できる商品のご案内。">
+    <meta name="twitter:image" content="https://niwaracing.github.io/teamhomepage/images/car-main.jpg">
+    <!-- 構造化データ (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "NIWA RACING",
+      "alternateName": "丹羽レーシング",
+      "image": "https://niwaracing.github.io/teamhomepage/images/teamrogo.jpg",
+      "url": "https://niwaracing.github.io/teamhomepage/",
+      "telephone": "+81-80-1172-4441",
+      "faxNumber": "+81-268-84-2674",
+      "email": "niwaracing@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "国分1530-1",
+        "addressLocality": "上田市",
+        "addressRegion": "長野県",
+        "postalCode": "386-0016",
+        "addressCountry": "JP"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.3783068,
+        "longitude": 138.2686449
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "丹羽 英司",
+        "alternateName": "Eiji Niwa"
+      },
+      "sameAs": [
+        "https://x.com/niwaracing",
+        "https://www.instagram.com/niwaracing",
+        "https://www.facebook.com/eiji.niwa.5/"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "21:00"
+        }
+      ],
+      "priceRange": "¥¥",
+      "description": "長野県上田市を拠点とするモータースポーツチーム。レーシングカーレンタル、本格シミュレーターレッスン、レーシングコーチング、新車・中古車・競技車両販売、車両製作・メンテナンスまで幅広くサポート。"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+        .font-oswald {
+            font-family: 'Oswald', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0) 65%, rgba(255,255,255,0.85) 96%, rgba(255,255,255,1) 100%), url('./images/car-main.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .accent-border {
+            border-left: 4px solid #e11d48;
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(225, 29, 72, 0.3);
+        }
+        .img-placeholder {
+            background-color: #f4f4f5;
+        }
+        /* カスタムスクロールバー */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e11d48;
+            border-radius: 10px;
+        }
+        .nav-link:hover {
+            color: #e11d48;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1);
+        }
+        .footer-map iframe {
+            filter: grayscale(0.1) contrast(1.1);
+            border-radius: 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased pb-20 lg:pb-0">
+
+    <!-- ナビゲーション -->
+    <nav class="fixed w-full z-50 bg-white border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center shrink-0">
+                    <a href="index.html">
+                        <img src="./images/teamrogo.jpg" alt="NIWA RACING ロゴ" class="h-14 w-auto object-contain" decoding="async">
+                    </a>
+                </div>
+                <!-- PC用メニュー -->
+                <div class="hidden xl:block">
+                    <div class="ml-4 flex items-baseline space-x-2 text-[12px] font-bold whitespace-nowrap">
+                        <a href="index.html" class="nav-link transition">ホーム</a>
+                        <a href="roadmap.html" class="nav-link transition">ロードマップ</a>
+                        <a href="categories.html" class="nav-link transition">参戦カテゴリー</a>
+                        <a href="Stai.html" class="nav-link transition">スーパー耐久特設</a>
+                        <a href="rental.html" class="nav-link transition">レーシングカーレンタル</a>
+                        <a href="maintenance.html" class="nav-link transition">メンテナンス</a>
+                        <a href="simulator.html" class="nav-link transition">レーシングシミュレーターレッスン</a>
+                        <a href="sales.html" class="nav-link transition">自動車販売・買取</a>
+                        <a href="coaching.html" class="nav-link transition">コーチング</a>
+                        <a href="sponsors.html" class="nav-link transition text-rose-600">スポンサー</a>
+                        <a href="goods.html" class="nav-link transition">グッズ</a>
+                    </div>
+                </div>
+                <!-- スマホ用ハンバーガーボタン -->
+                <div class="xl:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-zinc-900 hover:text-rose-600 focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- スマホ用ドロップダウンメニュー -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-gray-100 max-h-[calc(100dvh-80px)] overflow-y-auto">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-sm font-bold flex flex-col">
+                <a href="index.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">ホーム</a>
+                <a href="roadmap.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">ロードマップ</a>
+                <a href="categories.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">参戦カテゴリー</a>
+                <a href="Stai.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">スーパー耐久特設</a>
+                <a href="rental.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">レーシングカーレンタル</a>
+                <a href="maintenance.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">メンテナンス</a>
+                <a href="simulator.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">レーシングシミュレーターレッスン</a>
+                <a href="sales.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">自動車販売・買取</a>
+                <a href="coaching.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">コーチング</a>
+                <a href="sponsors.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition text-rose-600">スポンサー</a>
+                <a href="goods.html" class="block px-3 py-2 rounded-md hover:bg-gray-50 nav-link transition">グッズ</a>
+            </div>
+        </div>
+    </nav>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+    <div class="pt-20"></div>
+    <section class="relative py-24 md:py-32 px-4 text-center overflow-hidden bg-zinc-950 text-white">
+        <div class="absolute inset-0"><img src="./images/car-main.jpg" alt="" class="w-full h-full object-cover opacity-40"><div class="absolute inset-0 bg-zinc-950/60"></div></div>
+        <div class="relative max-w-4xl mx-auto">
+            <p class="text-rose-500 font-oswald text-sm tracking-[0.3em] uppercase font-bold mb-4">2026 / Our Partners</p>
+            <h1 class="font-oswald text-4xl md:text-6xl font-bold tracking-widest uppercase mb-6">Partners</h1>
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">スポンサー一覧</h2>
+            <p class="text-white/80 leading-relaxed">チームの挑戦を支えるスポンサーの皆さま。<br>一つひとつの支えを、走る力に。NIWA RACINGは、パートナーの皆さまとともに挑戦を続けます。</p>
+        </div>
+    </section>
+    <section class="py-20 md:py-28 px-4 bg-zinc-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold accent-border pl-4">スポンサー・パートナー</h3>
+                <p class="text-zinc-500 mt-4 text-sm md:text-base">公式サイトへのリンクを掲載しているスポンサー様は、カードからそのまま移動できます。</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/select-hotels-group.jpg" alt="Select Hotels Group ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">Select Hotels Group</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">国内で4つのホテルブランド（ザ・セレクトン／ほてる寛楽／ホテルセレクトイン／シティbyセレクト）を展開するホテルグループです。</p>
+                    <a href="https://shsg.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/takasago-airtec.jpg" alt="高砂エアテック ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">高砂エアテック</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">業務用から家庭用まで、空調機器の導入・点検・メンテナンスを手がける会社です。</p>
+                    <a href="https://takasagoair.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/sim-tech.jpg" alt="SIM TECH ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">Sim tech</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">空調のお仕事をされているパートナーです。</p>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/winmax.jpg" alt="ウィンマックス ロゴ" class="max-h-full max-w-full object-contain" loading="lazy" decoding="async">
+                    </div>
+                    <span class="inline-block bg-rose-600 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">NIWA RACINGで取り扱い・取り付け・施工可</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">ウィンマックス</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">ハイパフォーマンスブレーキパッドメーカー。ブレーキパッドやキャリパーキットなどを自社工場で開発・製造しています。NIWA RACINGでもお取り扱い・取り付けが可能です。</p>
+                    <a href="https://www.winmax.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/mazda.jpg" alt="MAZDA ロゴ" class="max-h-full max-w-full object-contain" loading="lazy" decoding="async">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">MAZDA</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">「人馬一体」の走りを追求する自動車メーカー。NIWA RACINGはマツダ・ロードスターでスーパー耐久シリーズに参戦しています。</p>
+                    <a href="https://www.mazda.com/ja/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-zinc-950 flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/garage-i.png?v=20261222b" alt="Garage-I ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">Garage-I</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">長野県岡谷市のロードスター専門ショップ。ロータリーエンジン搭載ロードスターの製作でも知られています。</p>
+                    <a href="https://www.lcv.ne.jp/~komaba7/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/fortec.jpg" alt="フォルテック ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-rose-600 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">NIWA RACINGで取り扱い・取り付け・施工可</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">フォルテック</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">モータースポーツ用エンジンオイルのブランド。耐久レース向けから街乗り向けまで、用途に合わせたオイルをラインナップしています。NIWA RACINGでもお取り扱いが可能です。</p>
+                    <a href="https://www.fortec-oil.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/ids-studio.jpg" alt="IDS Studio Limited ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">IDS Studio Limited</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">自動車の3Dサーフェイスデータ製作や非接触測定を手がける、横浜市のデザイン・エンジニアリング会社です。888号車のデザインを担当しました。</p>
+                    <a href="https://www.ids-studio.co.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-[#19297e] flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/sinkazai.jpg" alt="進化剤 ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-rose-600 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">NIWA RACINGで取り扱い・取り付け・施工可</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">進化剤</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">エンジンから排出されるCO・HCの低減に貢献する添加剤です（発売元：株式会社K2-BOX）。NIWA RACINGは進化剤の取扱施工店です。</p>
+                    <a href="https://www.sinkazai.com/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-zinc-950 flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/starfive-black.png" alt="StarFive ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">StarFive</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">神戸市のモーターレーシングストア。レーシングスーツやハーネスなどのレーシングギア・用品を取り扱っています。</p>
+                    <a href="https://www.star5.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/ogura-clutch.png" alt="OGURA CLUTCH ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">OGURA CLUTCH</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">クラッチ／ブレーキの総合メーカー。レース用強化クラッチ「ORC」シリーズでも知られています。</p>
+                    <a href="https://www.oguraclutch.co.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-white flex items-center justify-center overflow-hidden relative rounded-xl mb-5 p-4">
+                        <img src="./images/sponsors/laile.png" alt="レイル ロゴ" class="max-h-full max-w-full object-contain" loading="lazy">
+                    </div>
+                    <span class="inline-block bg-rose-600 text-white text-[11px] font-bold px-3 py-1 rounded-full mb-3">NIWA RACINGで取り扱い・取り付け・施工可</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">レイル</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">エンジン、冷却、シャシー、ブレーキなど幅広い自動車パーツを手がけるメーカーです。NIWA RACINGでもお取り扱い・取り付けが可能です。</p>
+                    <a href="https://laile.co.jp/" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-rose-600 font-bold text-sm">公式サイトへ <i class="fas fa-arrow-up-right-from-square text-xs"></i></a>
+                </div>
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm card-hover p-6 flex flex-col">
+                    <div class="aspect-video bg-zinc-100 flex items-center justify-center overflow-hidden relative rounded-xl mb-5 px-4">
+                        <span class="font-oswald font-bold text-xl md:text-2xl tracking-wider text-zinc-700 text-center">RED CREATE</span>
+                    </div>
+                    <span class="inline-block bg-zinc-100 text-zinc-500 text-[11px] font-bold px-3 py-1 rounded-full mb-3">パートナー</span>
+                    <h4 class="text-lg font-bold text-zinc-900 mb-2">RED CREATE</h4>
+                    <p class="text-sm text-zinc-500 leading-relaxed mb-5">AIとプロの編集を組み合わせた動画編集サービスです。フルテロップ対応の編集で、クリエイターの毎日投稿をスピード納品でサポートしています。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 md:py-28 px-4 bg-zinc-950 text-white">
+        <div class="max-w-7xl mx-auto">
+            <p class="text-rose-500 font-oswald text-sm tracking-[0.3em] uppercase font-bold mb-3">Handling &amp; Installation</p>
+            <h3 class="text-3xl md:text-4xl font-bold mb-6">その商品、NIWA RACINGで取り扱い・取り付け・施工ができます</h3>
+            <p class="text-white/70 leading-relaxed max-w-3xl mb-12">ウィンマックス、フォルテック、進化剤、レイルなど、レースの現場で実際に使用しているパートナー製品は、NIWA RACINGで取り扱い、取り付け、施工までご相談いただけます。競技車両はもちろん、普段お乗りの車両についてもお気軽にお問い合わせください。</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-zinc-900 border border-white/10 rounded-2xl p-6">
+                    <p class="font-oswald text-rose-500 font-bold tracking-wider mb-2">Winmax</p>
+                    <h4 class="text-white font-bold text-lg mb-3">ウィンマックス / WinmaX</h4>
+                    <p class="text-white/70 text-sm leading-relaxed">ブレーキ関連製品<br>取り扱い・取り付け・施工のご相談はNIWA RACINGまで。</p>
+                </div>
+                <div class="bg-zinc-900 border border-white/10 rounded-2xl p-6">
+                    <p class="font-oswald text-rose-500 font-bold tracking-wider mb-2">FORTEC</p>
+                    <h4 class="text-white font-bold text-lg mb-3">フォルテック / FORTEC</h4>
+                    <p class="text-white/70 text-sm leading-relaxed">オイル・ケミカル関連製品<br>取り扱い・取り付け・施工のご相談はNIWA RACINGまで。</p>
+                </div>
+                <div class="bg-zinc-900 border border-white/10 rounded-2xl p-6">
+                    <p class="font-oswald text-rose-500 font-bold tracking-wider mb-2">進化剤</p>
+                    <h4 class="text-white font-bold text-lg mb-3">進化剤</h4>
+                    <p class="text-white/70 text-sm leading-relaxed">添加剤関連製品<br>取り扱い・取り付け・施工のご相談はNIWA RACINGまで。</p>
+                </div>
+                <div class="bg-zinc-900 border border-white/10 rounded-2xl p-6">
+                    <p class="font-oswald text-rose-500 font-bold tracking-wider mb-2">LAILE</p>
+                    <h4 class="text-white font-bold text-lg mb-3">レイル / LAILE</h4>
+                    <p class="text-white/70 text-sm leading-relaxed">車両パーツ関連製品<br>取り扱い・取り付け・施工のご相談はNIWA RACINGまで。</p>
+                </div>
+            </div>
+            <div class="mt-12 flex flex-wrap gap-4">
+                <a href="maintenance.html" class="inline-block bg-rose-600 text-white font-bold px-8 py-4 rounded-full hover:bg-white hover:text-rose-600 transition">メンテナンス・車両製作を見る</a>
+                <a href="#contact" class="inline-block border border-white/40 text-white font-bold px-8 py-4 rounded-full hover:bg-white hover:text-zinc-900 transition">取り付け・施工を相談する</a>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-2xl md:text-3xl font-bold mb-4">2026シーズン 支援企業一覧</h3>
+            <p class="text-zinc-500 text-sm mb-8">2026シーズンを支えてくださった支援企業の皆さまです。</p>
+            <a href="./images/stai2026/sponsors_2026.jpg" target="_blank" rel="noopener" class="block rounded-2xl overflow-hidden ring-1 ring-zinc-200"><img src="./images/stai2026/sponsors_2026.jpg" alt="2026シーズン支援企業一覧" class="w-full h-auto" loading="lazy"></a>
+        </div>
+    </section>
+    <section class="relative py-24 px-4 text-white text-center overflow-hidden bg-zinc-950">
+        <div class="max-w-4xl mx-auto relative z-10">
+            <p class="text-rose-500 font-oswald text-sm tracking-[0.3em] uppercase font-bold mb-6">Partner with us</p>
+            <h3 class="text-3xl md:text-4xl font-bold tracking-widest mb-8">スポンサー様 大募集</h3>
+            <p class="text-white/80 leading-relaxed mb-10">私たちの挑戦を共に戦い、応援していただけるパートナー企業様・個人スポンサー様を募集しています。</p>
+            <a href="#contact" class="inline-block bg-rose-600 text-white font-bold px-10 py-4 rounded-full hover:bg-white hover:text-rose-600 transition"><i class="fas fa-handshake mr-2"></i>応援・お問い合わせはこちら</a>
+        </div>
+    </section>
+
+<footer id="contact" class="bg-white py-16 sm:py-20 px-4 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <!-- ロゴ & コンタクト -->
+                <div class="md:col-span-1">
+                    <img src="./images/teamrogo.jpg" alt="NIWA RACING" class="h-20 mb-8" loading="lazy" decoding="async">
+                    <div class="space-y-6">
+                        <h5 class="text-zinc-900 font-bold uppercase text-xs tracking-widest border-b border-rose-600 w-fit pb-1">Contact</h5>
+                        <div class="space-y-3">
+                            <p class="text-zinc-500 text-sm font-bold flex items-start gap-2">
+                                <i class="fas fa-map-marker-alt text-rose-600 mt-1 w-4 text-center"></i>
+                                <span>長野県上田市国分1530-1</span>
+                            </p>
+                            <p class="text-zinc-500 text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-phone text-rose-600 w-4 text-center"></i>
+                                <a href="tel:08011724441" class="hover:text-rose-600 transition">080-1172-4441</a>
+                            </p>
+                            <p class="text-zinc-500 text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-fax text-rose-600 w-4 text-center"></i>
+                                <span>TEL＆FAX：<a href="tel:0268842674" class="hover:text-rose-600 transition">0268-84-2674</a></span>
+                            </p>
+                            <p class="text-zinc-500 text-sm font-bold flex items-start gap-2">
+                                <i class="fas fa-clock text-rose-600 mt-1 w-4 text-center"></i>
+                                <span>営業時間：9:00〜21:00<br><span class="inline-block">定休日：不定休</span><span class="inline-block">（レース・イベント</span><span class="inline-block">参戦日等は休業）</span><br><span class="text-xs font-medium text-zinc-400"><span class="inline-block">※ご来店の際は</span><span class="inline-block">事前にお電話ください</span></span></span>
+                            </p>
+                            <a href="mailto:niwaracing@gmail.com" class="text-zinc-500 hover:text-rose-600 transition block font-medium flex items-center gap-2">
+                                <i class="fas fa-envelope text-rose-600 w-4 text-center"></i>
+                                niwaracing@gmail.com
+                            </a>
+                        </div>
+                        
+                        <h5 class="text-zinc-900 font-bold uppercase text-xs tracking-widest mt-8 border-b border-rose-600 w-fit pb-1">Follow Us</h5>
+                        <div class="flex flex-col space-y-4">
+                            <a href="https://x.com/niwaracing" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3 group text-zinc-400 hover:text-sky-500 transition w-fit">
+                                <span class="text-xl w-6 text-center"><i class="fab fa-x-twitter"></i></span>
+                                <span class="text-zinc-500 group-hover:text-sky-500 transition font-bold">@niwaracing</span>
+                            </a>
+                            <a href="https://www.instagram.com/niwaracing" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3 group text-zinc-400 hover:text-rose-600 transition w-fit">
+                                <span class="text-xl w-6 text-center"><i class="fab fa-instagram"></i></span>
+                                <span class="text-zinc-500 group-hover:text-rose-600 transition font-bold">@niwaracing</span>
+                            </a>
+                            <a href="https://www.facebook.com/eiji.niwa.5/" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-3 group text-zinc-400 hover:text-blue-600 transition w-fit">
+                                <span class="text-xl w-6 text-center"><i class="fab fa-facebook-f"></i></span>
+                                <span class="text-zinc-500 group-hover:text-blue-600 transition font-bold">NIWA RACING</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- マップセクション (NIWA RACING) -->
+                <div class="md:col-span-3">
+                    <h5 class="text-zinc-900 font-bold uppercase text-xs tracking-widest mb-6">NIWA RACING</h5>
+                    <div class="footer-map h-[300px] md:h-[450px] w-full shadow-inner bg-zinc-50 p-2 rounded-2xl">
+                        <!-- 長野県上田市国分1530-1 の埋め込み -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3215.111451000623!2d138.2686449!3d36.3783068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601d848762746401%3A0xc391b11f71a06705!2z44CSMzg2LTAwMTYg6ZW36YeO55yM5LiK55Sw5biC5Zu95YiGMTUzMC0x!5e0!3m2!1sja!2sjp!4v1712218000000!5m2!1sja!2sjp" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-10 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-zinc-400 font-bold">
+                    © 2026 NIWA RACING TEAM. All Rights Reserved.
+                </p>
+                <div class="flex gap-8 text-[10px] font-bold text-zinc-400">
+                    <a href="#" class="hover:text-rose-600 transition">PRIVACY POLICY</a>
+                    <a href="#" class="hover:text-rose-600 transition">TERMS OF SERVICE</a>
+                    <a href="tokushoho.html" class="hover:text-rose-600 transition">特定商取引法に基づく表記</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- モバイル用固定アクションバー（スマホ・タブレット専用） -->
+    <aside class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-gray-200 px-3 py-2 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+        <div class="max-w-md mx-auto grid grid-cols-3 gap-2">
+            <a href="tel:08011724441" class="flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-800 transition active:scale-95 text-center">
+                <i class="fas fa-phone-alt text-base text-zinc-700 mb-0.5"></i>
+                <span class="text-[10px] font-bold tracking-tight">電話相談</span>
+            </a>
+            <a href="#contact" class="flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition active:scale-95 text-center">
+                <i class="fas fa-envelope text-base mb-0.5"></i>
+                <span class="text-[10px] font-bold tracking-tight">お問い合わせ</span>
+            </a>
+            <a href="#contact" class="flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-800 transition active:scale-95 text-center">
+                <i class="fas fa-map-marker-alt text-base text-rose-600 mb-0.5"></i>
+                <span class="text-[10px] font-bold tracking-tight">アクセス</span>
+            </a>
+        </div>
+    </aside>
+
+</body>
+</html>
