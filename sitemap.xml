@@ -51,6 +51,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://niwaracing.github.io/teamhomepage/sponsors.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://niwaracing.github.io/teamhomepage/tokushoho.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
